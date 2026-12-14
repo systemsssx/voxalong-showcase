@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>声伴 Voxalong · 成果展示页</title>
+  <meta name="description" content="声伴 Voxalong：面向视障用户的端云协同电脑交互助手。第十一届华为 ICT 大赛中国创新赛赛题 2 作品成果展示。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="声伴 Voxalong · 成果展示页" />
+  <meta property="og:description" content="面向视障用户的端云协同电脑交互助手：30 秒视觉宣传片、11 分 27 秒蒙眼实机全程演示与端云交互试演台。" />
+  <meta property="og:url" content="https://systemsssx.github.io/voxalong-showcase/" />
+  <meta property="og:image" content="https://systemsssx.github.io/voxalong-showcase/social-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://systemsssx.github.io/voxalong-showcase/social-preview.png" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#top" class="brand-mark" aria-label="声伴 Voxalong 返回顶部">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="6" cy="12" r="2.2" fill="#1F5C52" />
+          <path d="M10.5 7.5A6.4 6.4 0 0 1 10.5 16.5" stroke="#1F5C52" stroke-width="1.6" stroke-linecap="round" />
+          <path d="M14.5 4.8A10.2 10.2 0 0 1 14.5 19.2" stroke="#666561" stroke-width="1.3" stroke-linecap="round" />
+          <rect x="18" y="4.5" width="4" height="15" rx="0.8" stroke="#161615" stroke-width="1.3" />
+        </svg>
+        <span class="brand-name">声伴</span>
+        <span class="brand-en">VOXALONG</span>
+      </a>
+
+      <nav class="site-nav" aria-label="页面章节">
+        <a href="#films">双片<span class="nav-ext">演示</span></a>
+        <a href="#artifacts"><span class="nav-ext">三件</span>构成</a>
+        <a href="#workflow"><span class="nav-ext">交互</span>试演</a>
+        <a href="#mechanisms"><span class="nav-ext">关键</span>机制</a>
+        <a href="#proof">实机<span class="nav-ext">与对照</span></a>
+        <a href="#benchmark">实测<span class="nav-ext">与落款</span></a>
+      </nav>
+
+      <span class="header-badge">华为 ICT 大赛中国创新赛 · 赛题 2</span>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ====================================================================
+         S01 · 卷首铭牌与双片放映台 [松]
+         ==================================================================== -->
+    <section id="films" class="hero-sec">
+      <div class="wrap">
+        <div class="hero-head">
+          <div>
+            <p class="hero-eyebrow">ACCESSIBILITY INTERACTION AGENT · SHOWCASE</p>
+            <div class="hero-title-row">
+              <h1 class="hero-title">声伴</h1>
+              <span class="hero-title-en">VOXALONG</span>
+            </div>
+            <p class="hero-desc">
+              面向全盲与低视力用户的端云协同电脑交互助手。用日常口语听清屏幕重点、委托跨软件操作，执行途中随时可打断、可撤回。
+            </p>
+          </div>
+          <div class="hero-meta-col">
+            <svg class="hero-motif" viewBox="0 0 160 58" fill="none" aria-hidden="true">
+              <circle cx="14" cy="29" r="3" fill="#161615" />
+              <path d="M24 19 A14 14 0 0 1 24 39" stroke="#161615" stroke-width="1.3" stroke-linecap="round" />
+              <path d="M36 12 A24 24 0 0 1 36 46" stroke="#666561" stroke-width="1.15" stroke-linecap="round" />
+              <path d="M50 6 A34 34 0 0 1 50 52" stroke="#B8B6B0" stroke-width="1.0" stroke-linecap="round" />
+              <line x1="17" y1="29" x2="144" y2="29" stroke="#1F5C52" stroke-width="1.2" stroke-dasharray="3.5 3" />
+              <rect x="96" y="7" width="44" height="44" stroke="#C9C7C1" stroke-width="1.1" />
+              <polygon points="96,7 124,14 124,44 96,51" fill="#EFECE6" stroke="#8F8E88" stroke-width="1.1" />
+              <circle cx="144" cy="29" r="2.6" fill="#1F5C52" />
+            </svg>
+            <span class="hero-team-line">南京邮电大学 · Deepsleeper1017</span>
+          </div>
+        </div>
+
+        <!-- Dual Video Matte-Graphite Cinema Theater -->
+        <div class="cinema-stage">
+          <div class="cinema-bar">
+            <div class="film-tabs" role="tablist" aria-label="成果视频切换">
+              <button type="button" class="film-tab is-active" role="tab" aria-selected="true" data-film="promo">
+                <span>视觉宣传片</span>
+                <span class="film-tab-dur">00:30</span>
+              </button>
+              <button type="button" class="film-tab" role="tab" aria-selected="false" data-film="demo">
+                <span>蒙眼实机全程演示</span>
+                <span class="film-tab-dur">11:27</span>
+              </button>
+            </div>
+            <div class="cinema-status">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="cinema-status-text">PROMO 00:00 / 00:30</span>
+            </div>
+          </div>
+
+          <div class="cinema-viewport">
+            <video id="video-promo" class="cinema-video" controls playsinline preload="metadata" poster="media/poster_promo.jpg">
+              <source src="media/promo_voxalong.mp4" type="video/mp4" />
+            </video>
+            <video id="video-demo" class="cinema-video" controls playsinline preload="metadata" poster="media/poster_demo.jpg" hidden>
+              <source src="media/demo_voxalong_web.mp4" type="video/mp4" />
+            </video>
+          </div>
+
+          <div class="cinema-foot">
+            <div class="film-caption-row">
+              <p id="film-caption-text" class="film-caption-text">
+                30 秒视觉宣传片：从嘈杂弹窗与 20 次 Tab 试探切入，呈现插盘即启、0.04 ms 语音打断与 1.80 s 整段播报体验。
+              </p>
+              <span id="film-caption-meta" class="film-caption-meta">1080p 60fps · H.264 · 00:30</span>
+            </div>
+
+            <!-- 5 Exact Real Chapters from Demo Video -->
+            <div id="chapter-deck" class="chapter-deck" hidden>
+              <div class="chapter-deck-head">
+                <span class="chapter-deck-label">实机演示章节快跳（对应视频左上角真实演练段落，点击直接跳播）</span>
+              </div>
+              <div class="chapter-grid">
+                <button type="button" class="chap-btn is-current" data-time="0">
+                  <span class="chap-time">00:00</span>
+                  <span class="chap-name">01 · 桌面结构化报告</span>
+                </button>
+                <button type="button" class="chap-btn" data-time="74">
+                  <span class="chap-time">01:14</span>
+                  <span class="chap-name">02 · 浏览器插件联动</span>
+                </button>
+                <button type="button" class="chap-btn" data-time="131">
+                  <span class="chap-time">02:11</span>
+                  <span class="chap-name">03 · 浏览器实操浏览</span>
+                </button>
+                <button type="button" class="chap-btn" data-time="249">
+                  <span class="chap-time">04:09</span>
+                  <span class="chap-name">04 · 关键信息自行确认</span>
+                </button>
+                <button type="button" class="chap-btn" data-time="449">
+                  <span class="chap-time">07:29</span>
+                  <span class="chap-name">05 · 微信实机操控</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         S02 · 解决什么与三件构成 [实]
+         ==================================================================== -->
+    <section id="artifacts">
+      <div class="wrap">
+        <div class="sec-kicker">
+          <span class="sec-num">02</span>
+          <span class="sec-en">Problem &amp; Components</span>
+          <span class="sec-rule"></span>
+        </div>
+        <h2 class="sec-title">解决什么与三件构成</h2>
+        <p class="sec-lead">
+          当学习、办公与沟通都装进视觉密集的桌面界面，视障用户面对的不只是“看不见”，而是听屏与操控两侧同时被卡住。
+        </p>
+
+        <div class="problem-duo">
+          <div class="problem-col">
+            <p class="problem-tag">听屏侧 · 二维界面被迫串行念读</p>
+            <p>
+              网页广告、顶栏导航与弹窗混杂在一起，传统读屏只能沿控件树逐句朗读。用户在听觉窄缝里很难把零碎条目拼成全貌，听一半常被弹窗打断。
+            </p>
+          </div>
+          <div class="problem-col is-accent">
+            <p class="problem-tag">操控侧 · 背快捷键盲试且缺乏托底</p>
+            <p>
+              跨软件切换窗口后焦点极易弹回页顶，只能重新连按几十次 Tab 试探。面对改文档、删文件或微信发消息，也没有随时可停手和可撤回的本地护栏。
+            </p>
+          </div>
+        </div>
+
+        <div class="artifact-strip">
+          <div class="artifact-item">
+            <div class="artifact-svg-box">
+              <svg width="64" height="68" viewBox="0 0 64 68" fill="none" aria-hidden="true">
+                <rect x="22" y="4" width="20" height="14" rx="1.5" stroke="#161615" stroke-width="1.3" />
+                <line x1="28" y1="9" x2="28" y2="13" stroke="#666561" stroke-width="1.2" />
+                <line x1="36" y1="9" x2="36" y2="13" stroke="#666561" stroke-width="1.2" />
+                <rect x="14" y="18" width="36" height="44" rx="4" fill="#FAF9F6" stroke="#161615" stroke-width="1.4" />
+                <circle cx="32" cy="40" r="3" fill="#1F5C52" />
+              </svg>
+            </div>
+            <span class="artifact-idx">COMPONENT 01</span>
+            <h3 class="artifact-title">免驱便携 U 盘</h3>
+            <p class="artifact-desc">
+              枚举为标准 USB 复合设备（MSC 与 HID），复用系统原生驱动并内含绿色运行时。常用电脑插盘 1–2 秒自启、拔盘退出；陌生电脑合规一键启动，用完零残留。
+            </p>
+          </div>
+
+          <div class="artifact-item">
+            <div class="artifact-svg-box">
+              <svg width="64" height="68" viewBox="0 0 64 68" fill="none" aria-hidden="true">
+                <rect x="14" y="4" width="24" height="60" rx="12" fill="#161615" />
+                <circle cx="26" cy="24" r="6" stroke="#9A9993" stroke-width="1.1" />
+                <circle cx="26" cy="24" r="2.6" stroke="#F2F0EA" stroke-width="1.2" />
+                <path d="M21 47 Q23.5 43 26 47 T31 47" stroke="#67AA9D" stroke-width="1.3" />
+                <path d="M44 20 A10 10 0 0 1 44 36" stroke="#1F5C52" stroke-width="1.4" stroke-linecap="round" />
+                <path d="M51 15 A17 17 0 0 1 51 41" stroke="#8F8E88" stroke-width="1.1" stroke-linecap="round" />
+              </svg>
+            </div>
+            <span class="artifact-idx">COMPONENT 02</span>
+            <h3 class="artifact-title">客制化语音终端</h3>
+            <p class="artifact-desc">
+              由市售蓝牙语音棒刷写定制固件改造，正面仅留一枚凹陷主键：空闲按住说话，执行或播报途中一按立刻急停。反向低延迟通道驱动马达区分轻震、慢震与高危双震。
+            </p>
+          </div>
+
+          <div class="artifact-item">
+            <div class="artifact-svg-box">
+              <svg width="74" height="68" viewBox="0 0 74 68" fill="none" aria-hidden="true">
+                <rect x="6" y="10" width="62" height="42" rx="3" fill="#FAF9F6" stroke="#161615" stroke-width="1.4" />
+                <line x1="16" y1="22" x2="54" y2="22" stroke="#161615" stroke-width="1.4" />
+                <line x1="16" y1="31" x2="46" y2="31" stroke="#1F5C52" stroke-width="1.5" />
+                <line x1="16" y1="40" x2="38" y2="40" stroke="#C9C7C1" stroke-width="1.3" />
+                <line x1="37" y1="52" x2="37" y2="61" stroke="#161615" stroke-width="1.4" />
+                <line x1="25" y1="61" x2="49" y2="61" stroke="#161615" stroke-width="1.4" />
+              </svg>
+            </div>
+            <span class="artifact-idx">COMPONENT 03</span>
+            <h3 class="artifact-title">本地调度程序与云端协同</h3>
+            <p class="artifact-desc">
+              在 Windows 后台按输入层、调度层与用户层接力运转，配合浏览器去噪扩展与 44 项软件特化本地 MCP 工具，协同华为云大模型与语音服务把口语落成可控操作。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         S03 · 一次语音委托如何跑通（原生交互试演台） [破]
+         ==================================================================== -->
+    <section id="workflow">
+      <div class="wrap">
+        <div class="sec-kicker">
+          <span class="sec-num">03</span>
+          <span class="sec-en">Interactive Workflow Simulator</span>
+          <span class="sec-rule"></span>
+        </div>
+        <h2 class="sec-title">一次语音委托如何跑通</h2>
+        <p class="sec-lead">
+          调度层不是按死板顺序一级一级试错，而是先通过全局截屏与四区控件树建立整体视野，再由大模型结合 7 套 Skill 方法论在四类并行路径里一步择优。点选下面三个日常任务试演，或直接按下「急停打断」。
+        </p>
+
+        <div class="sim-shell">
+          <div class="sim-toolbar">
+            <div class="sim-scenarios" role="group" aria-label="试演场景选择">
+              <button type="button" class="sim-btn is-active" data-scene="portal">门户网页查通知</button>
+              <button type="button" class="sim-btn" data-scene="wechat">微信找同音好友“言射”</button>
+              <button type="button" class="sim-btn" data-scene="expense">核算 3 月差旅费并写档</button>
+            </div>
+            <div class="sim-actions">
+              <button type="button" id="sim-estop-btn" class="estop-btn">模拟主键急停打断</button>
+            </div>
+          </div>
+
+          <div class="sim-utterance">
+            <p id="sim-quote" class="sim-quote">“现在这个网页上主要讲了什么？帮我念一下教务通知里的报名截止时间。”</p>
+            <span id="sim-gen-badge" class="sim-gen-badge">会话代数 Gen 1 · 运转中</span>
+          </div>
+
+          <div class="sim-layers">
+            <div class="sim-layer">
+              <div class="layer-head">
+                <span class="layer-code">LAYER 3.1</span>
+                <h3 class="layer-name">输入层</h3>
+              </div>
+              <p id="sim-input" class="layer-detail"></p>
+              <p id="sim-input-note" class="layer-note"></p>
+            </div>
+
+            <div class="sim-layer is-highlight">
+              <div class="layer-head">
+                <span class="layer-code">LAYER 3.2</span>
+                <h3 class="layer-name">调度层</h3>
+              </div>
+              <p id="sim-dispatch" class="layer-detail"></p>
+              <p id="sim-dispatch-note" class="layer-note"></p>
+            </div>
+
+            <div class="sim-layer">
+              <div class="layer-head">
+                <span class="layer-code">LAYER 3.3</span>
+                <h3 class="layer-name">用户层</h3>
+              </div>
+              <p id="sim-user" class="layer-detail"></p>
+              <p id="sim-user-note" class="layer-note"></p>
+            </div>
+          </div>
+
+          <div class="sim-paths-bar">
+            <div class="sim-paths-head">
+              <span class="sim-paths-title">四类并行能力路径（AgentArts 主脑 × 7 套 Skill 方法论自主择优）</span>
+              <span class="sim-paths-sub">按当前场景直接选最稳的一路，走不通即时换路</span>
+            </div>
+            <div class="path-grid">
+              <div id="path-a" class="path-cell is-picked">
+                <div class="path-cell-id">PATH A</div>
+                <div class="path-cell-name">协议插件直达</div>
+                <div class="path-cell-desc">办公文档直读直写 · 网页去噪扩展 · 系统播控</div>
+              </div>
+              <div id="path-b" class="path-cell">
+                <div class="path-cell-id">PATH B · 桌面主力</div>
+                <div class="path-cell-name">视觉指导控树</div>
+                <div class="path-cell-desc">先全局截屏看清布局，再调四区 UIA 控树直操</div>
+              </div>
+              <div id="path-c" class="path-cell">
+                <div class="path-cell-id">PATH C</div>
+                <div class="path-cell-name">联想与快捷键</div>
+                <div class="path-cell-desc">常识推断与列表循环倒切，跳过冗余逐项重找</div>
+              </div>
+              <div id="path-d" class="path-cell">
+                <div class="path-cell-id">PATH D · 补位</div>
+                <div class="path-cell-name">限步像素微操</div>
+                <div class="path-cell-desc">仅无树封闭黑箱按需调用，配先查后动与熔断</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sim-output">
+            <div>
+              <p id="sim-spoken-label" class="spoken-label">用户层口语输出（已滤除路径与工程术语）</p>
+              <p id="sim-spoken" class="spoken-text"></p>
+            </div>
+            <div class="haptic-box">
+              <div class="haptic-top">
+                <span style="color: var(--ink-muted);">掌心线性马达</span>
+                <span id="sim-haptic-mode" class="haptic-mode">清脆单震 · 结果送达</span>
+              </div>
+              <svg class="haptic-wave" viewBox="0 0 232 30" fill="none" aria-hidden="true">
+                <line x1="4" y1="15" x2="228" y2="15" stroke="#E4E2DC" stroke-width="1" />
+                <path id="sim-wave-line" d="M 4 15 L 58 15 Q 72 4 86 15 Q 100 26 114 15 L 228 15" stroke="#1F5C52" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         S04 · 四项关键机制落地 [实]
+         ==================================================================== -->
+    <section id="mechanisms">
+      <div class="wrap">
+        <div class="sec-kicker">
+          <span class="sec-num">04</span>
+          <span class="sec-en">Core Mechanisms</span>
+          <span class="sec-rule"></span>
+        </div>
+        <h2 class="sec-title">四项关键机制落地</h2>
+        <p class="sec-lead">
+          去掉概念包装，真正决定视障用户在普通 Windows 电脑上能否放心长期使用的，是以下四处工程底座。
+        </p>
+
+        <div class="mech-grid">
+          <article class="mech-cell">
+            <div class="mech-head">
+              <span class="mech-num">01</span>
+              <h3 class="mech-title">华为云四项服务融合</h3>
+            </div>
+            <p class="mech-body">
+              云端依托华为云 AgentArts 编排主脑、看屏与后台路线三个角色（原型经 CodeArts CLI HTTP/SSE 热常驻直连验证，5.62&nbsp;s 就绪并封禁 78 项无关开发工具）。语音接入华为云 SIS 流式识别、专有热词表与 160 字整段合成，封闭软件无树时调用华为云通用文字识别 OCR 补位；客户端内置纯 Python HMAC-SHA256 签名直连，断网自动切回本地听写与 OCR。
+            </p>
+            <div class="mech-tags">
+              <span>AgentArts 编排</span>
+              <span>SIS 识别与整段合成</span>
+              <span>通用 OCR 补位</span>
+              <span>IAM AK/SK 免依赖鉴权</span>
+            </div>
+          </article>
+
+          <article class="mech-cell">
+            <div class="mech-head">
+              <span class="mech-num">02</span>
+              <h3 class="mech-title">全局感知与四区控树协同</h3>
+            </div>
+            <p class="mech-body">
+              开启窗口防自遮挡抓屏（<code>WDA_EXCLUDEFROMCAPTURE</code>），先用全局画面与 OCR 摸清窗口分区、当前状态与按钮文字，再对顶、左、主、底四个独立区域跑有界 BFS 控件树扫描，避免大树超时并彻底取消盲跳 Tab。所有 UIA 调用隔离在独立 STA 线程内加硬超时，配合执行后画面回读复核与封闭列表循环置底。
+            </p>
+            <div class="mech-tags">
+              <span>抓屏防自遮挡</span>
+              <span>四区有界 BFS 控树</span>
+              <span>独立 STA 线程隔离</span>
+              <span>执行后画面复核</span>
+            </div>
+          </article>
+
+          <article class="mech-cell">
+            <div class="mech-head">
+              <span class="mech-num">03</span>
+              <h3 class="mech-title">去隐私使用习惯记忆</h3>
+            </div>
+            <p class="mech-body">
+              针对视障用户高频访问固定网站与重复组合操作的负担，后台子 Agent 剥离聊天正文与口令，仅将域名和 1/2/3 语义分区选择器存成高频“熟路”，同时把日常一句话存为口语“专属连招”，延续偏爱音色、SIS 热词与 12 条非隐私剪贴板。所有偏好随便携 U 盘本地漫游，复用熟路前先过画面核验闸，发现网页改版即自动重扫刷新。
+            </p>
+            <div class="mech-tags">
+              <span>高频网站去隐私熟路</span>
+              <span>自然口语专属连招</span>
+              <span>随 U 盘本地漫游</span>
+              <span>改版自动重扫刷新</span>
+            </div>
+          </article>
+
+          <article class="mech-cell">
+            <div class="mech-head">
+              <span class="mech-num">04</span>
+              <h3 class="mech-title">本地物理强拦截与撤回</h3>
+            </div>
+            <p class="mech-body">
+              高危操作防线不依赖脆弱的提示词约束，而是在本机用零端口命名管道建起绕不开的拦截闸门。命中改档、删文件或外发消息时立即挂起执行、触发高危双震并念清对象与风险，播报完毕经语音口令或本地按钮确认才放行；文档写入前自动留存字节快照支持全额撤回，喊停则同步触发云端 <code>/abort</code> 与管道残令拦截。
+            </p>
+            <div class="mech-tags">
+              <span>零端口命名管道</span>
+              <span>先查后动与连错熔断</span>
+              <span>字节快照全额撤回</span>
+              <span>0.04 ms 混音打断</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         S05 · 真机界面与日常对照 [破]
+         ==================================================================== -->
+    <section id="proof">
+      <div class="wrap">
+        <div class="sec-kicker">
+          <span class="sec-num">05</span>
+          <span class="sec-en">Live Interface &amp; Comparisons</span>
+          <span class="sec-rule"></span>
+        </div>
+        <h2 class="sec-title">真机界面与日常对照</h2>
+        <p class="sec-lead">
+          左侧可切看声伴真实运行界面切片（点击图片可放大细看），右侧为高频日常任务下与传统读屏及通用电脑 Agent 的过程实录。
+        </p>
+
+        <div class="proof-split">
+          <!-- Left: Real Screenshot Lightbox Gallery -->
+          <div class="gallery-stage">
+            <button type="button" id="gallery-open-lightbox" class="gallery-main-btn" aria-label="点击放大当前实机界面截图">
+              <img id="gallery-main-img" class="gallery-main-img" src="assets/img/hud_double_vibe.png" alt="高危改档命中 04 双震拦截" />
+              <span class="gallery-zoom-hint">点击放大查看</span>
+            </button>
+            <p id="gallery-cap" class="gallery-cap"></p>
+            <div class="gallery-thumbs" role="group" aria-label="真机界面切片切换">
+              <button type="button" class="thumb-btn is-active" data-idx="0">04 双震拦截</button>
+              <button type="button" class="thumb-btn" data-idx="1">网页去噪扩展</button>
+              <button type="button" class="thumb-btn" data-idx="2">02 慢震推进</button>
+              <button type="button" class="thumb-btn" data-idx="3">门户弹窗实景</button>
+            </div>
+          </div>
+
+          <!-- Right: Tabbed Real Everyday Comparisons -->
+          <div class="cmp-box">
+            <div class="cmp-tabs" role="tablist" aria-label="日常场景对照切换">
+              <button type="button" class="cmp-tab is-active" data-cmp="nvda">对照传统读屏（NVDA）</button>
+              <button type="button" class="cmp-tab" data-cmp="agent">对照通用电脑 Agent</button>
+            </div>
+
+            <div class="cmp-body">
+              <!-- Pane 1: vs NVDA -->
+              <div class="cmp-pane" data-cmp-pane="nvda">
+                <p class="cmp-scene">场景：打开综合门户网页，跳过广告与弹窗，查阅通知里的“报名截止时间”</p>
+                <div class="cmp-block">
+                  <p class="cmp-role">传统读屏（NVDA）实测记录</p>
+                  <p>按控件树从头线性念读导航与推广链接，需连按 20 余次 Tab 才能勉强绕过；站点通知弹窗关闭后焦点直接弹回页顶，刚才听到哪儿完全丢失，只能逐段盲听重找。</p>
+                </div>
+                <div class="cmp-block is-ours">
+                  <p class="cmp-role">声伴（Voxalong）对话记录</p>
+                  <p><strong>用户：</strong>“现在这个网页上主要讲了什么？”</p>
+                  <p><strong>声伴（慢震 · 去噪）：</strong>“广告与弹窗已帮你挡掉，页面分 4 块：1 号搜索、2 号今日头条、3 号教务通知、4 号常见服务。”</p>
+                  <p><strong>用户：</strong>“念一下 3 号教务通知里的报名截止时间。”</p>
+                  <p><strong>声伴（清脆单震）：</strong>“《春季竞赛报名》本周五 17:00 截止，需交电子版报名表，要我接着念完整正文吗？”</p>
+                </div>
+              </div>
+
+              <!-- Pane 2: vs Generic Computer Agent -->
+              <div class="cmp-pane" data-cmp-pane="agent" hidden>
+                <p class="cmp-scene">场景：打开微信，查看好友“言射”（语音常听成同音词“颜社”）的最新聊天记录</p>
+                <div class="cmp-block">
+                  <p class="cmp-role">通用电脑 Agent（Codex / DSH 等）实测记录</p>
+                  <p>干等 25 秒无声反馈，脚本读本地库失败又盲搜“颜社”误进无关记录，最后把原始报错直接念进用户耳朵：</p>
+                  <div class="cmp-err-line">[ToolError] WeChat.exe has no CLI endpoint. UIA timeout (0x80010106), retry=3 aborted.</div>
+                </div>
+                <div class="cmp-block is-ours">
+                  <p class="cmp-role">声伴（Voxalong · 视障特化）对话记录</p>
+                  <p><strong>声伴（同音防误搜追问）：</strong>“列表里没看到‘颜社’，是语言的言、射箭的射吗？我先不乱进搜一搜。”</p>
+                  <p><strong>用户：</strong>“对，就是言射。”</p>
+                  <p><strong>声伴（气泡辨人 · 真人口语）：</strong>“找到啦！言射刚发来两条消息，问你明早九点的会能不能准时到，你还没回。要我逐条念原话，还是直接帮你回一句？”</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         S06 · 本机实测与团队落款 [松]
+         ==================================================================== -->
+    <section id="benchmark">
+      <div class="wrap">
+        <div class="sec-kicker">
+          <span class="sec-num">06</span>
+          <span class="sec-en">Measured Results &amp; Colophon</span>
+          <span class="sec-rule"></span>
+        </div>
+        <h2 class="sec-title">本机实测与团队落款</h2>
+        <p class="sec-lead">
+          以下数据全部来自本机实测与自研架构优化，已剔除开源模型或外部底座自带的基础指标。
+        </p>
+
+        <div class="table-scroll">
+          <table class="bench-table">
+            <thead>
+              <tr>
+                <th>评估维度</th>
+                <th>测试项目与范围</th>
+                <th>本机实测结果</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="bench-dim">任务效能</td>
+                <td class="bench-scope">V1–V11 自动化回归套件、实时桌面基准与典型办公读写任务</td>
+                <td class="bench-val">V1–V11 11/11 通过；桌面基准 6/6 通过；协议直读 0.006–0.109&nbsp;s；42 行表格写档 0.045&nbsp;s；AI 单轮 8.4&nbsp;s</td>
+              </tr>
+              <tr>
+                <td class="bench-dim">安全与定位</td>
+                <td class="bench-scope">命名管道高危拦截、字节快照撤回、无关工具封禁与封闭软件识别</td>
+                <td class="bench-val">高危拦截 100%；快照撤回 100%；封禁 78 项开发工具；列表置底 ≥&nbsp;99.4%；聊天气泡辨人 2.97&nbsp;s</td>
+              </tr>
+              <tr>
+                <td class="bench-dim">实时响应</td>
+                <td class="bench-scope">双轨混音语音打断、本地快车道响应与 HTTP/SSE 热常驻调度就绪</td>
+                <td class="bench-val">语音打断 0.04&nbsp;ms；快车道响应 0.05&nbsp;s；热常驻调度服务就绪 5.62&nbsp;s</td>
+              </tr>
+              <tr>
+                <td class="bench-dim">语音播报</td>
+                <td class="bench-scope">华为云 SIS 160 字整段合成、长网页去广告提取与播报术语过滤</td>
+                <td class="bench-val">整段合成 20.66&nbsp;s → 1.80&nbsp;s（提速近 10 倍）；网页提纯正文 360–414&nbsp;字；路径与工程术语 0 泄露</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="bench-footnote">
+          评测边界说明：上述指标均在 Windows 11 本机真实环境下测得；面向真实视障用户的 NASA-TLX 认知负荷与 SUS 可用性主观评分，正依托分级日常任务集对标 NVDA 持续抽样采集，尚不作提前外推。
+        </p>
+
+        <footer class="colophon">
+          <div>
+            <p class="colophon-title">参赛作品与团队信息</p>
+            <p>第十一届华为 ICT 大赛中国创新赛 · 赛题 2（基于华为云 AgentArts 智能体开发平台的 Agent 设计和应用）</p>
+            <p>南京邮电大学 · 队伍 <strong>Deepsleeper1017</strong> · 指导老师：周超 · 队员：丘宏铭、曹瑾容、杨镇赫</p>
+          </div>
+          <div>
+            <p class="colophon-title">依赖边界与本地查看说明</p>
+            <p>本展示页为纯静态零外部依赖封装，离线双击 <code>index.html</code> 或部署至静态托管平台均可完整播放两部视频并体验交互试演台；演示视频已另行转码为通用 1080p H.264 网页兼容版，完整 2K 原片保留在提交根目录。</p>
+            <p>技术底座致谢：华为云 AgentArts / CodeArts CLI / SIS / OCR，Python MCP 生态，FasterWhisper 与 RapidOCR 离线兜底引擎。</p>
+          </div>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Image Lightbox Modal -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-inner">
+      <div class="lightbox-bar">
+        <span id="lightbox-title">实机界面放大预览</span>
+        <button type="button" id="lightbox-close" class="lightbox-close">关闭（Esc）</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <script defer src="assets/app.js"></script>
+</body>
+</html>

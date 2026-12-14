@@ -1,0 +1,18 @@
+# Strictly forbid local tracking docs, outlines, source code, and secrets
+01_项目过程记录.md
+02_项目全局总结.md
+03_文件分类与清理清单.md
+行文逻辑.txt
+逐节大纲.txt
+逐页大纲.txt
+qa_shots/
+qa_verify.py
+*.py
+*.pyc
+__pycache__/
+*.log
+.env
+.env.*
+*.ttf
+源代码/
+shengban_usb_app/
